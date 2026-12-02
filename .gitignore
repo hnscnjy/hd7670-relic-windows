@@ -1,0 +1,8 @@
+_build/
+_mingw*/
+*.zip
+*.gguf
+*.exe
+*.obj
+*.lib
+devices.json
