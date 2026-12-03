@@ -1,0 +1,6 @@
+;!@Install@!UTF-8!
+Title="HD7670 AI Bundle - Catalyst 15.7.1 + D3D11 llama.cpp"
+BeginPrompt="Install HD7670 AI Bundle (driver + D3D11 llama.cpp + tools)?"
+RunProgram="install.bat"
+Directory="%TEMP%\HD7670_AI_Bundle"
+;!@InstallEnd@!
